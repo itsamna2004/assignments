@@ -1,0 +1,104 @@
+#Assignment on classes and objects
+# 1.define a class book with attribute title, author and a method to display detials.
+
+# class Book:
+#     def __init__(self, title, author):
+#         self.title = title
+#         self.author = author
+
+#     def greet(self):
+#         print(f"Hello, I have an interesting book, which has a title of {self.title} and The author of this book is {self.author}")
+
+# # Create an instance of the Person class
+# boooky= Book("Dark Psychology","John Gamee")
+
+# # Call the greet method
+# boooky.greet()
+#Done
+
+# 2. create a class circle with an attribute radius and methods to calculate area and circumference.
+# import math
+
+# class Circle:
+#     def __init__(self, radius):
+#         self.radius = radius
+
+#     def area(self):
+#         return math.pi * (self.radius ** 2)
+
+#     def circumference(self):
+#         return 2 * math.pi * self.radius
+
+# circle1 = Circle(5)
+# circle2 = Circle(10)
+
+# print(f"Circle 1: Radius = {circle1.radius}")
+# print(f"Area = {circle1.area():.2f}")
+# print(f"Circumference = {circle1.circumference():.2f}\n")
+
+# print(f"Circle 2: Radius = {circle2.radius}")
+# print(f"Area = {circle2.area():.2f}")
+# print(f"Circumference = {circle2.circumference():.2f}")
+#done
+
+# 3. write a class employee that stores name and salary.add a method to increase salary by a percentage.
+# class Employee:
+#     def __init__(self, name, salary):
+#         self.name = name
+#         self.salary = salary
+
+#     def increase_salary(self, percentage):
+#         increase_amount = self.salary * (percentage / 100)
+#         self.salary += increase_amount
+#         print(f"Salary increased by {percentage}%. New salary: {self.salary}")
+
+# emp1 = Employee("Amna", 50000)
+# print(f"Employee: {emp1.name}, Current Salary: {emp1.salary}")
+
+# emp1.increase_salary(10)  #Done
+
+# 4. define a class calculator with methods add, substract, multiply, divide. create an object and use it.
+
+# class Calculator:
+#     def add(self, a, b):
+#         return a + b
+
+#     def subtract(self, a, b):
+#         return a - b
+
+#     def multiply(self, a, b):
+#         return a * b
+
+#     def divide(self, a, b):
+#         if b == 0:
+#             return "Error! Division by zero."
+#         return a / b
+
+
+# calc = Calculator()
+
+# print("Addition:", calc.add(10, 5))
+# print("Subtraction:", calc.subtract(10, 5))
+# print("Multiplication:", calc.multiply(10, 5))
+# print("Division:", calc.divide(10, 5)) 
+
+# 5. create a class student with attributes name, marks, add a method to check if marks are >=50(pass/fail.)
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+    def check_result(self):
+        if self.marks >= 50:
+            print(f"{self.name} has Passed ")
+        else:
+            print(f"{self.name} has Failed ")
+
+s1 = Student("Ali", 75)
+s2 = Student("Ayesha", 45)
+s3 = Student("Ahmed", 50)
+
+s1.check_result()
+s2.check_result()
+s3.check_result()
+#Done
